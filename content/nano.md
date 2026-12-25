@@ -6,10 +6,9 @@ tags: ['service']
 short_desc: "A cryptocurrency with no transaction fees, good for small tips."
 ---
 Nano (abbreviated XNO) is a cryptocurrency with [zero transaction
-fees](https://docs.nano.org/what-is-nano/overview/) and confirmations
-that usually take a second or two. Since sending it costs nothing, even
-very small tips arrive in full, which makes it a good fit for a donation
-address on your website.
+fees](https://docs.nano.org/what-is-nano/overview/). Since sending it
+costs nothing, even very small tips arrive in full, which makes it a good
+fit for a donation address on your website.
 
 Note that Nano is **not** a private currency: like Bitcoin, every
 account and every transaction is public on the ledger. If privacy
